@@ -6,8 +6,9 @@ Start with a job to be done. Supply a small fictional input, a checkable outcome
 
 ## 编辑与检查 · Editing and checks
 
-- Edit `catalog.json`. Bilingual pairs are ordered Chinese, then English. Keep IDs stable so existing links continue to work.
-- Use first-party documentation or source files. Describe when a resource fits. Check the source before changing the review date.
-- Run `node src/build.mjs` with Node.js 22 or later. No package install is required. The script regenerates both READMEs, both example guides, SKILL.md files and the offline HTML in `dist/`.
-- Open the HTML with networking off. Try search, sample input, language switching and copying on wide and narrow screens. Refresh the screenshots in `assets/` for visible changes.
-- Review generated changes before submitting. Include no private data. The MIT license applies to original material here. Linked projects retain their own terms.
+首页与试验文章手工维护。原始输入、回答和输出样品保持不变。复测另开目录，说明工具、日期、版本、适用范围和失败记录。区分作者编写的参考例与工具真正交回的结果。
+
+- Edit README.md and README.en.md together. Keep original evidence immutable and put new trials in a separate directory.
+- Use catalog.json for bilingual exercises, Chinese first. Preserve stable IDs and existing links. Update src/field.html when a test changes.
+- Run node src/build.mjs with Node.js 22 or later to rebuild both example guides, task indexes and offline HTML. Test both languages without networking and refresh the two assets/preview screenshots.
+- Use official sources and disclose any vendor affiliation. Only submit non-sensitive material you may share. Linked projects keep their own licenses.

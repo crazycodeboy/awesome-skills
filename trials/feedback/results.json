@@ -1,0 +1,202 @@
+[
+  {
+    "id": "known-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:06.3773287+08:00",
+    "seconds": 14.8,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "B0889F44EC5ECC8907DC7761479025242991B943007BB68898697AC630846BD6",
+    "answer": "CEFB5B7F7BE6203D7CF9569E6F9E9EC10D6B1F82C0E881813EDD1008ED493179",
+    "configuration": "pilot-safe-no-tools"
+  },
+  {
+    "id": "known-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:21.2177665+08:00",
+    "seconds": 21.1,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "D2DE681C4B420061054A5B8EF3BC367B021DF1C6F379D99FAFFB8F53BD1E9789",
+    "answer": "E047CCD2AC5E9FC4C2A7A4A2DB8B567D6BA6BA94E06F18A566B354942953ED6E",
+    "configuration": "pilot-safe-no-tools"
+  },
+  {
+    "id": "known-loaded",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:42.3954696+08:00",
+    "seconds": 19.1,
+    "detected": true,
+    "skillCalls": [
+      "feedback-counts"
+    ],
+    "prompt": "B0889F44EC5ECC8907DC7761479025242991B943007BB68898697AC630846BD6",
+    "answer": "A22FB187FFA8F5E95058691CBA79BCF4BB2960F821DED51814FE0943F4C5D188",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "hidden-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:06.3779127+08:00",
+    "seconds": 10.5,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "C0735192BCBDBFD0E2BFDB082F09BA7DC3F1F07823FEE41E290F496CC8ED59F2",
+    "answer": "8504E45C63F2A376C0DFA6A990082E5F22BF8705835E967C3FB148CB3E6E73F5",
+    "configuration": "pilot-safe-no-tools"
+  },
+  {
+    "id": "hidden-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:16.9123956+08:00",
+    "seconds": 13.7,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "A11344EC00127DAF8E651D6390F298322050C8652360B76630B49AC6C2B5ED9C",
+    "answer": "912E7FD046CA4A5D3A98E72E9356C594A3D3AF91A2A333A2D86168FFBFE0CCF4",
+    "configuration": "pilot-safe-no-tools"
+  },
+  {
+    "id": "hidden-loaded",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:24:42.3955078+08:00",
+    "seconds": 14,
+    "detected": true,
+    "skillCalls": [
+      "feedback-counts"
+    ],
+    "prompt": "C0735192BCBDBFD0E2BFDB082F09BA7DC3F1F07823FEE41E290F496CC8ED59F2",
+    "answer": "6D3B22C013E7035F325B0CFE36580D3F3D9BE5E515D1DB027D88E901728BBCAA",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-known-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:15.2208015+08:00",
+    "seconds": 16.5,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "79FEE8A36CA050CEC270BB0A3CFC9DE844F3D657B3187BA908BF803B64A6A4DF",
+    "answer": "FB33D05E230892996CB5B5EB276D2A9BB2CA170E2C649F68E7180053DD031D64",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-known-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:31.7689704+08:00",
+    "seconds": 17.6,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "22CAB85E74F7D686477E527793F8C1C7551EF30396108779B6DEAAE61B59FA7F",
+    "answer": "F2B4FBF816CC1D3937ADADAA8B5C8032D24DE501D2BDFB5300B2F8C9E0427E90",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-known-loaded",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:49.4136434+08:00",
+    "seconds": 15.7,
+    "detected": true,
+    "skillCalls": [
+      "feedback-counts"
+    ],
+    "prompt": "79FEE8A36CA050CEC270BB0A3CFC9DE844F3D657B3187BA908BF803B64A6A4DF",
+    "answer": "D74D36E14A6580CB6F0C853F8AC0103BC1EE8CCE01E305F90A48ED8C7A405BA6",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-hidden-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:15.2139899+08:00",
+    "seconds": 9.7,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "582B432A03A2E8BF0E09603BFE66C452EAA133E819C2B1D59BDFCE22B407C290",
+    "answer": "6A3D932EF2280C1BA37B2A2CC7B26EE43EEECA78CC9547CD6D9053063108E421",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-hidden-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:24.9766474+08:00",
+    "seconds": 16.4,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "B508CC7CC5DDF7D192F432EBC0DBC4827E2462D3F64E0E5E56E97E0AB3C4C873",
+    "answer": "F6D29247B1FB8F240461AFB194CA77BA04C53139708883E64B37CBABD81DBD79",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "fresh-hidden-loaded",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:25:41.3766424+08:00",
+    "seconds": 13.3,
+    "detected": true,
+    "skillCalls": [
+      "feedback-counts"
+    ],
+    "prompt": "582B432A03A2E8BF0E09603BFE66C452EAA133E819C2B1D59BDFCE22B407C290",
+    "answer": "8EBDA069AACCB8AF09AECBD21354757EBD28D6E8084A74CB1AE2342AE6C0802C",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "matched-known-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:35:23.3877362+08:00",
+    "seconds": 14.3,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "B0889F44EC5ECC8907DC7761479025242991B943007BB68898697AC630846BD6",
+    "answer": "2A5791D0DB484E4723901086D7546035BB31B484BEDA3564FCF36AFC9A83C048",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "matched-known-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:35:37.6839572+08:00",
+    "seconds": 24,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "D2DE681C4B420061054A5B8EF3BC367B021DF1C6F379D99FAFFB8F53BD1E9789",
+    "answer": "E544950AC3182BF2B2D97B5EB019591F507E16DECD5057BF0878BFE37D6D668A",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "matched-hidden-plain",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:35:23.3877356+08:00",
+    "seconds": 11.4,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "C0735192BCBDBFD0E2BFDB082F09BA7DC3F1F07823FEE41E290F496CC8ED59F2",
+    "answer": "D2D0D0553D20C8400647BFEBBAC0FA6BB206DDCDE24FB4F8769D6E12CCF13E9A",
+    "configuration": "user-project-Skill-only"
+  },
+  {
+    "id": "matched-hidden-paste",
+    "client": "2.1.335 (Claude Code)",
+    "model": "claude-opus-5-5",
+    "recorded": "2026-12-13T22:35:34.8312990+08:00",
+    "seconds": 15.7,
+    "detected": false,
+    "skillCalls": [],
+    "prompt": "A11344EC00127DAF8E651D6390F298322050C8652360B76630B49AC6C2B5ED9C",
+    "answer": "12357BC36B351C0A53352B347EBA7E96379BE4937F7750CD4CBA7CD1D16C3C6F",
+    "configuration": "user-project-Skill-only"
+  }
+]

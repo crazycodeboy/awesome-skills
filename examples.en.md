@@ -1,6 +1,6 @@
 # Awesome Skill · Worked examples
 
-[Home](README.en.md) · [简体中文](examples.md) · [Download offline · HTML](https://github.com/crazycodeboy/awesome-skill/releases/latest/download/awesome-skill.html)
+[Home](README.en.md) · [简体中文](examples.md) · [Offline guide · HTML](https://github.com/crazycodeboy/awesome-skill/releases/latest/download/awesome-skill.html)
 
 Try an entire block, then replace the text under “Material”. Check the facts and conditions. The wording can vary.
 

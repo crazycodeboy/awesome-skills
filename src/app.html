@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; form-action 'none'; base-uri 'none'">
 <title>Awesome Skill · crazycodeboy</title>
 <style>
 *{box-sizing:border-box}
@@ -94,6 +94,7 @@ article{padding:20px}header{height:60px}.brand{font-size:18px;gap:8px}.live{disp
 </header>
 <main>
   <section class="hero"><h1 id="heading"></h1><p id="intro"></p><div class="art" aria-hidden="true"><i></i><i></i><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></i></div></section>
+  @@FIELD@@
   <div class="grid">
     <aside><input id="search" type="search" autocomplete="off"><select id="pick"></select><nav id="list"></nav></aside>
     <article id="detail">
@@ -131,7 +132,7 @@ const el = (tag, text) => {
 }
 const cards = book.cards
 let lang = location.hash === '#en' ? 1 : 0
-let active = cards[0]
+let active = cards.find(c=>c.id==='feedback-counts')
 const tr = (zh, en) => lang ? en : zh
 const drafts = new Map()
 const pad = num => String(num).padStart(2, '0')

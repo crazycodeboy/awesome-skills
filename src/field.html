@@ -1,0 +1,33 @@
+<style>
+#counter{background:#2d2150;border-radius:20px;color:#fff;padding:clamp(14px,2vw,28px);margin-bottom:25px}
+#counter label{display:inline-flex;gap:9px;align-items:center;margin:4px 14px 8px 0;cursor:pointer}
+#counter input{width:19px;height:19px;accent-color:#c9fa6c}
+#counter div.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px auto}
+#counter .stats div{padding:12px;background:#45366e;border-radius:12px}
+.stats b{display:block;font-size:clamp(22px,4vw,42px);color:#deff8b}
+#counter summary{cursor:pointer;padding:10px 0}
+#counter pre{overflow:auto;max-height:240px;white-space:pre-wrap;overflow-wrap:anywhere;background:#191332;padding:10px;color:white}
+html[lang="zh-CN"] #counter [lang=en],html[lang=en] #counter [lang=zh]{display:none}
+</style>
+<section id="counter">
+<label><input type="checkbox" checked id="detail"><span lang="zh">第 09 行写清工具名</span><span lang="en">Name the tool in row 09</span></label>
+<label><input type="checkbox" checked id="ident"><span lang="zh">保留账号列</span><span lang="en">Keep account IDs</span></label>
+<div class="stats" aria-live="polite"><div><b>48</b><span lang="zh">原始行</span><span lang="en">Rows</span></div><div><b id="hits"></b><span lang="zh">收录推荐</span><span lang="en">Submissions</span></div><div><b id="unique"></b><span lang="zh">投稿账号</span><span lang="en">Submitters</span></div></div>
+<p><span lang="zh">这是本地计数练习。沿用实测的判断，省去名称就排除第 09 行。没有账号时无法按账号去重。推荐者也未必用过这些工具。</span><span lang="en">Local counting exercise. We follow the recorded responses and drop row 09 when the name is missing. No IDs means no distinct count. Submitters may not be users.</span></p>
+<details><summary><span lang="zh">展开 48 条改写记录（× 代表排除）</span><span lang="en">See 48 adapted Chinese rows (× means excluded)</span></summary><pre id="srows"></pre></details></section>
+<script>
+(()=>{
+const {rows,exclude}={"exclude":["05","13","16","21","29","31"],"rows":[{"id":"01","account":"U24","text":"推荐纹身制版工具"},{"id":"02","account":"U43","text":"建议收录机器人资料库"},{"id":"03","account":"U09","text":"推荐接口监测工具"},{"id":"04","account":"U28","text":"在音频里加入歌曲生成器"},{"id":"05","account":"U47","text":"请问导航站算收录范围吗"},{"id":"06","account":"U13","text":"视频类增加制作工具"},{"id":"07","account":"U32","text":"建议添加商业数据连接器"},{"id":"08","account":"U51","text":"推荐中转工具"},{"id":"09","account":"U17","text":"加入通用应用分类"},{"id":"10","account":"U36","text":"收录文档润色工具"},{"id":"11","account":"U02","text":"推荐数字人工具"},{"id":"12","account":"U21","text":"推荐社交媒体助手"},{"id":"13","account":"U40","text":"打车应用"},{"id":"14","account":"U06","text":"加一个模拟数据技能"},{"id":"15","account":"U25","text":"加入落地页技能"},{"id":"16","account":"U25","text":"误发的测试帖请忽略"},{"id":"17","account":"U44","text":"加一个网络检索技能"},{"id":"18","account":"U32","text":"推荐六个通用技能"},{"id":"19","account":"U10","text":"推荐美术工具包"},{"id":"20","account":"U29","text":"提交短视频技能"},{"id":"21","account":"U48","text":"探针"},{"id":"22","account":"U14","text":"提交本地脱敏技能"},{"id":"23","account":"U33","text":"提交改稿技能"},{"id":"24","account":"U52","text":"新增市场营销技能"},{"id":"25","account":"U18","text":"加入代理运维工具"},{"id":"26","account":"U37","text":"收录社交网络"},{"id":"27","account":"U03","text":"申请加入记忆工具"},{"id":"28","account":"U22","text":"推荐智能体框架"},{"id":"29","account":"U41","text":"智能体"},{"id":"30","account":"U07","text":"加搜索优化连接器"},{"id":"31","account":"U26","text":"创意助手应该放在哪一类"},{"id":"32","account":"U45","text":"推荐测试工具"},{"id":"33","account":"U11","text":"收录接口服务"},{"id":"34","account":"U30","text":"添加统一接口网关"},{"id":"35","account":"U49","text":"加入桌面机器人"},{"id":"36","account":"U15","text":"收录招聘网关"},{"id":"37","account":"U34","text":"推荐电路图技能"},{"id":"38","account":"U00","text":"推荐发票查重技能"},{"id":"39","account":"U19","text":"推荐歌词视频技能"},{"id":"40","account":"U38","text":"提交短视频工具"},{"id":"41","account":"U04","text":"建议加研究技能"},{"id":"42","account":"U23","text":"推荐广告创意工具"},{"id":"43","account":"U07","text":"加搜索优化连接器"},{"id":"44","account":"U07","text":"加搜索优化连接器"},{"id":"45","account":"U42","text":"推荐店铺分析技能"},{"id":"46","account":"U08","text":"推荐贴纸技能"},{"id":"47","account":"U23","text":"推荐社交调研工具"},{"id":"48","account":"U27","text":"建议收录项目地图"}]}
+const $=id=>document.getElementById(id)
+function recount(){
+ const key=$('ident').checked, full=$('detail').checked
+ const yes=r=>!exclude.includes(r.id)&&(r.id!=='09'||full)
+ const passed=rows.filter(yes)
+ $('hits').textContent=passed.length
+ $('unique').textContent=key?new Set(passed.map(x=>x.account)).size:'—'
+ $('srows').textContent=rows.map(r=>(yes(r)?'✓ ':'× ')+r.id+'  '+(key?r.account+'  ':'')+(r.id==='09'&&full?'请把 Whizi ':'')+r.text).join('\n')
+}
+$('ident').onchange=$('detail').onchange=recount
+recount()
+})()
+</script>

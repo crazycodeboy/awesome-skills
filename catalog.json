@@ -2,16 +2,16 @@
   "key": "skill",
   "reviewed": "2026-12-13",
   "headline": [
-    "把常做的事存成技能",
-    "Save a task for next time"
+    "哪些算投稿，来自几个不同账号？",
+    "How many accounts submitted resources?"
   ],
   "intro": [
-    "选一项技能，用例子试一遍。直接复制到聊天框，或下载 SKILL.md 交给支持技能的助手。",
-    "Try an example in a chat, or save SKILL.md for a compatible assistant."
+    "切换第 09 行和账号列，看看哪些数字还能报。下方可以复制八个中文办公技能。",
+    "Change row 09 or hide the account IDs. Try the eight bilingual skills below."
   ],
   "summary": [
-    "把会议记录、读书笔记和创作素材变成能反复使用的工作步骤。每项技能都有输入样例、参考结果和易错点。",
-    "Reusable Agent Skills for work, study and writing. Each includes sample input, a reference result and a failure to catch."
+    "八个双语技能。先看普通提问、粘贴和安装三种方式的真实记录。",
+    "Eight bilingual skills with a comparison of plain prompting, pasted instructions and an installed skill."
   ],
   "button": [
     "复制技能指令",
@@ -22,8 +22,8 @@
     "Reusable instructions"
   ],
   "file": [
-    "技能试用手册",
-    "Skill sampler"
+    "技能试用记录",
+    "Skill test log"
   ],
   "tagline": [
     "复用技能",
