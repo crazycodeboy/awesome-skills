@@ -1,0 +1,4 @@
+interface:
+  display_name: "Match claims to evidence"
+  short_description: "Link each draft claim to supplied evidence"
+  default_prompt: "Use $claim-ledger to match claims to evidence from my notes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extract real commitments"
+  short_description: "Separate promises from open questions"
+  default_prompt: "Use $meeting-commitments to extract real commitments from my notes."

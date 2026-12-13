@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cut a script to fit"
+  short_description: "Fit a script to a measured speaking pace"
+  default_prompt: "Use $spoken-cut to cut a script to fit from my notes."

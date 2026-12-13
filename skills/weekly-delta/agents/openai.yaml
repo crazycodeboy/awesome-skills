@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a change-only update"
+  short_description: "Show changes and gaps across two reports"
+  default_prompt: "Use $weekly-delta to write a change-only update from my notes."

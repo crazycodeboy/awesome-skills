@@ -1,0 +1,4 @@
+interface:
+  display_name: "Storyboard a decision deck"
+  short_description: "Plan a three-slide decision story"
+  default_prompt: "Use $slide-story to storyboard a decision deck from my notes."

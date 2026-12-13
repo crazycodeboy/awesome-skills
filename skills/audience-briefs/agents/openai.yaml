@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adapt one update for three audiences"
+  short_description: "Keep the same facts across three audiences"
+  default_prompt: "Use $audience-briefs to adapt one update for three audiences from my notes."

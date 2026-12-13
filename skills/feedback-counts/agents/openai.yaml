@@ -1,0 +1,4 @@
+interface:
+  display_name: "Count feedback without duplicates"
+  short_description: "Count people and mentions independently"
+  default_prompt: "Use $feedback-counts to count feedback without duplicates from my notes."

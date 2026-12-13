@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make contrast flashcards"
+  short_description: "Turn confusing concepts into practice cards"
+  default_prompt: "Use $recall-pairs to make contrast flashcards from my notes."
